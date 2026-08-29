@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Bharat, The Stupid 🎂😂</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#090711;
+    color:white;
+    overflow-x:hidden;
+}
+
+.page{
+    min-height:100vh;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 18px;
+    position:relative;
+    overflow:hidden;
+}
+
+.page.active{
+    display:flex;
+    animation:pageIn .7s ease;
+}
+
+@keyframes pageIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.content{
+    width:100%;
+    max-width:900px;
+    position:relative;
+    z-index:5;
+}
+
+.small{
+    font-size:11px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    opacity:.6;
+    margin-bottom:18px;
+}
+
+h1,h2{
+    font-family:'DM Serif Display',serif;
+    font-weight:400;
+}
+
+h1{
+    font-size:clamp(60px,15vw,120px);
+    line-height:.9;
+    margin-bottom:25px;
+}
+
+h2{
+    font-size:clamp(45px,10vw,78px);
+    line-height:1;
+    margin-bottom:18px;
+}
+
+.highlight{
+    color:#ff9fc5;
+}
+
+.subtitle{
+    max-width:650px;
+    margin:0 auto 34px;
+    line-height:1.85;
+    color:#d8d2dc;
+    font-size:15px;
+}
+
+button{
+    border:none;
+    padding:14px 28px;
+    border-radius:999px;
+    background:white;
+    color:#111;
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.03);
+}
+
+.next{
+    margin-top:30px;
+}
+
+/* BACKGROUNDS */
+
+#page1{
+    background:
+    radial-gradient(circle at 50% 35%,#382038,#130d19 46%,#090711 82%);
+}
+
+#page2{
+    background:
+    radial-gradient(circle at 30% 25%,#30203a,#0c0913 68%);
+}
+
+#memories{
+    background:
+    radial-gradient(circle at 10% 10%,#40263b,transparent 34%),
+    radial-gradient(circle at 90% 90%,#27203d,transparent 35%),
+    #0b0910;
+}
+
+#page3{
+    background:
+    radial-gradient(circle at 50% 18%,#241826,#0b0910 67%);
+}
+
+#page4{
+    background:
+    radial-gradient(circle at 50% 35%,#47263d,#120b16 68%);
+}
+
+/* PAGE 1 */
+
+.birthday{
+    font-size:17px;
+    letter-spacing:7px;
+    color:#ffb4d1;
+}
+
+.number{
+    font-size:clamp(90px,21vw,175px);
+    font-family:'DM Serif Display',serif;
+    color:#ffb1d0;
+    line-height:.88;
+}
+
+/* MEMORY SECTION */
+
+.memory-heading{
+    font-size:clamp(46px,10vw,78px);
+    margin-bottom:12px;
+}
+
+.memory-subtitle{
+    color:#bdb7c2;
+    font-size:14px;
+    line-height:1.8;
+    max-width:570px;
+    margin:0 auto 40px;
+}
+
+.memory-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:24px;
+    max-width:780px;
+    margin:auto;
+}
+
+.memory-card{
+    background:#f4eee9;
+    color:#17131a;
+    padding:10px 10px 18px;
+    border-radius:5px;
+    box-shadow:0 18px 45px rgba(0,0,0,.42);
+    transition:.4s ease;
+}
+
+.memory-card:nth-child(1){
+    transform:rotate(-3deg);
+}
+
+.memory-card:nth-child(2){
+    transform:rotate(3deg);
+}
+
+.memory-card:nth-child(3){
+    transform:rotate(2deg);
+}
+
+.memory-card:nth-child(4){
+    transform:rotate(-2deg);
+}
+
+.memory-card:nth-child(5){
+    transform:rotate(-2.5deg);
+}
+
+.memory-card:nth-child(6){
+    transform:rotate(2.5deg);
+}
+
+.memory-card:hover{
+    transform:rotate(0) translateY(-8px) scale(1.02);
+}
+
+.memory-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+    border-radius:2px;
+}
+
+.memory-caption{
+    font-family:'DM Serif Display',serif;
+    font-size:19px;
+    margin-top:13px;
+}
+
+.memory-small{
+    font-size:10px;
+    color:#777;
+    margin-top:6px;
+}
+
+.memory-note{
+    margin:38px auto 0;
+    max-width:560px;
+    color:#d5ced8;
+    font-size:14px;
+    line-height:1.8;
+}
+
+/* LETTER */
+
+.letter{
+    background:rgba(255,255,255,.055);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:25px;
+    padding:35px 28px;
+    max-width:720px;
+    margin:auto;
+    text-align:left;
+    line-height:1.9;
+    color:#e5e0e7;
+    box-shadow:0 20px 80px rgba(0,0,0,.35);
+}
+
+.hello{
+    color:#ffafd0;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.final{
+    font-size:clamp(29px,6vw,54px);
+    line-height:1.35;
+}
+
+.signature{
+    margin-top:30px;
+    color:#ffafd0;
+    font-size:17px;
+}
+
+/* MUSIC */
+
+.music{
+    position:fixed;
+    right:18px;
+    top:18px;
+    width:48px;
+    height:48px;
+    padding:0;
+    border-radius:50%;
+    z-index:100;
+    background:rgba(255,255,255,.12);
+    color:white;
+    backdrop-filter:blur(10px);
+    display:none;
+}
+
+.music.show{
+    display:block;
+}
+
+.music.playing{
+    animation:spin 3s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* FLOATING HEARTS */
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    font-size:20px;
+    opacity:.7;
+    animation:floatUp linear forwards;
+    pointer-events:none;
+    z-index:2;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+
+    15%{
+        opacity:.8;
+    }
+
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* CELEBRATION */
+
+#celebration{
+    position:fixed;
+    inset:0;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    background:rgba(8,6,15,.45);
+    backdrop-filter:blur(5px);
+    z-index:200;
+}
+
+#celebration.show{
+    display:flex;
+    animation:fadeIn .35s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+.celebrate-box{
+    width:min(90%,520px);
+    padding:42px 25px;
+    border-radius:28px;
+    background:rgba(22,15,29,.95);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 25px 100px rgba(0,0,0,.55);
+    animation:pop .6s ease;
+}
+
+@keyframes pop{
+    0%{
+        transform:scale(.6);
+        opacity:0;
+    }
+
+    80%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.celebrate-title{
+    font-family:'DM Serif Display',serif;
+    font-size:clamp(43px,11vw,75px);
+    line-height:1;
+    color:#ffafd0;
+}
+
+.celebrate-text{
+    margin:18px 0 25px;
+    line-height:1.7;
+    color:#ddd6e0;
+}
+
+.confetti{
+    position:fixed;
+    top:-30px;
+    z-index:250;
+    pointer-events:none;
+    animation:confettiFall var(--duration) linear forwards;
+}
+
+@keyframes confettiFall{
+    to{
+        transform:
+        translate3d(var(--drift),110vh,0)
+        rotate(900deg);
+        opacity:0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:560px){
+
+    .memory-grid{
+        gap:15px;
+    }
+
+    .memory-card{
+        padding:7px 7px 14px;
+    }
+
+    .memory-card img{
+        height:205px;
+    }
+
+    .memory-caption{
+        font-size:15px;
+    }
+
+    .letter{
+        padding:25px 20px;
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- MUSIC BUTTON -->
+
+<button
+    class="music"
+    id="musicBtn"
+    onclick="toggleMusic()"
+>
+    🎵
+</button>
+
+
+<!-- SONG FILE -->
+<!-- Apni legally obtained song/instrumental file ka naam song.mp3 rakho -->
+
+<audio id="music" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ================= PAGE 1 ================= -->
+
+<section class="page active" id="page1">
+
+<div class="content">
+
+    <div class="small">
+        A little surprise for someone
+    </div>
+
+    <div class="birthday">
+        BIRTHDAY BOY 🎂
+    </div>
+
+    <h1>
+        Hey<br>
+        <span class="highlight">Bharat.</span>
+    </h1>
+
+    <p class="subtitle">
+
+        Yes, you.<br>
+
+        The one and only
+        <b>STUPID</b>. 😂
+
+        <br><br>
+
+        Before you start complaining...
+
+        <br>
+
+        just click the button. 👀
+
+    </p>
+
+    <button onclick="nextPage('page2')">
+        Open Your Surprise 🎁
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================= PAGE 2 ================= -->
+
+<section class="page" id="page2">
+
+<div class="content">
+
+    <div class="small">
+        Today is officially
+    </div>
+
+    <div class="number">
+        YOUR<br>
+        DAY.
+    </div>
+
+    <p class="subtitle">
+
+        Congratulations, Bharat.
+
+        <br>
+
+        You have successfully survived another year
+        of being this stupid and without me. 😭😂
+
+        <br><br>
+
+        But jokes apart...
+
+        <br>
+
+        I hope this birthday gives you
+        a thousand reasons to smile. 🫶🏻
+
+    </p>
+
+    <button onclick="nextPage('memories')">
+        Open The Memories 📸
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================= MEMORIES ================= -->
+
+<section class="page" id="memories">
+
+<div class="content">
+
+    <div class="small">
+        Yes, these are all mine. 😌
+    </div>
+
+    <h2 class="memory-heading">
+
+        Your Birthday<br>
+
+        <span class="highlight">
+            Punishment. 😂
+        </span>
+
+    </h2>
+
+    <p class="memory-subtitle">
+
+        You thought you were getting a normal
+        birthday website?
+
+        <br>
+
+        Nope.
+
+        You also have to look at my photos. 😭😂
+
+    </p>
+
+
+    <div class="memory-grid">
+
+
+        <!-- PHOTO 1 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory1.jpg"
+                alt="Photo memory 1"
+            >
+
+            <div class="memory-caption">
+                Farewell ki din tujhe hi yaad kiya tha
+            </div>
+
+            <div class="memory-small">
+                Haan bhai, itna special treatment roz nahi milta. 😂
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 2 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory2.jpg"
+                alt="Photo memory 2"
+            >
+
+            <div class="memory-caption">
+                “Tenth ki photo h jo tumne miss kar di thi ”
+            </div class="memory-small">
+                me hu na bhejne ke liye  </div>
+
+
+        <!-- PHOTO 3 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory3.jpg"
+                alt="Photo memory 3"
+            >
+
+            <div class="memory-caption">
+                “Itni achhi photos waste thodi karungi. 😌”
+            </div>
+
+            <div class="memory-small">
+                Tumhari birthday website hai, meri personal exhibition nahi... maybe. 😂
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 4 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory4.jpg"
+                alt="Photo memory 4"
+            >
+
+            <div class="memory-caption">
+                “Okay fine... ek cute wali bhi. 🤭”
+            </div>
+
+            <div class="memory-small">
+                
+              Nazar mt laga dena suar....
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 5 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory5.jpg"
+                alt="Photo memory 5"
+            >
+
+            <div class="memory-caption">
+                “Still scrolling, Stupid? 👀”
+            </div>
+
+            <div class="memory-small">
+                Mujhe pata tha poori photos dekhoge. 😂
+            </div>
+
+        </div>
+
+
+        <!-- PHOTO 6 -->
+
+        <div class="memory-card">
+
+            <img
+                src="memory6.jpg"
+                alt="Photo memory 6"
+            >
+
+            <div class="memory-caption">
+                “Last one... pakka. 😂”
+            </div>
+
+            <div class="memory-small">
+                Ab bas. Birthday hai tera, but tolerate mujhe hi karna padega. 😭🫶🏻
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <p class="memory-note">
+
+        Okay, enough of my face. 😂
+
+        <br>
+
+        Ab thoda serious hone ka natak karte hain...
+
+    </p>
+
+
+    <button
+        class="next"
+        onclick="nextPage('page3')"
+    >
+        Now Read This 💌
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================= LETTER ================= -->
+
+<section class="page" id="page3">
+
+<div class="content">
+
+    <div class="small">
+        Something I actually mean
+    </div>
+
+    <h2>
+        Dear
+        <span class="highlight">
+            Stupid,
+        </span>
+    </h2>
+
+
+    <div class="letter">
+
+        <div class="hello">
+            Happy Birthday, Bharat! 🎂😂
+        </div>
+
+
+        <p>
+
+            Oye Stupid, ek saal aur bada ho gaya tu. 😭
+            Lekin tension mat le...
+            maturity abhi bhi kahin dikh nahi rahi. 😂
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Honestly, mujhe nahi pata tha ki tere birthday ke liye
+            itni mehnat karungi. Phir socha,
+            chalo ek baar toh apne favourite headache ke liye
+            kuch special kar hi deti hu . 😌😂 ab nhi ho toh kya hua pahle to the hi na 
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Humari dosti mein jitni bakchodi thi,
+            utni shayad kisi normal friendship mein allowed bhi nahi hoti. 😭
+
+            Kabhi irritate karna,
+            kabhi faltu ke jokes,
+            kabhi bina reason ke hasi...
+
+            Kaha se kaha aa gaye na apan pahle kabhi ek din bhi bina baat kiye nhi jata tha or ab 2 saal ho gaye or pata bhi nhi chala.... Kaha kisi Shiddat se lekar ab kuch bhi nhi hu ..... Ik it's a part of life isliye ab jyada sochti nhi hu ....
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Tu un logon mein se hai jinke saath
+            har conversation serious reh hi nahi sakti.
+
+            Aur shayad isi wajah se teri dosti achhi lagti thi pr tujhe kabhi bhool nhi paungi.
+
+            Tu annoying tha,
+            stupid tha,
+            kabhi-kabhi extra stupid bhi tha...
+
+            but haan,
+            important bhi tha. 🫶🏻
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Bas itna chahti hoon ki life mein tu hamesha khush rahe,
+            jo bhi karna chahta hai usmein success mile,
+
+            aur tere paas hamesha aise log rahein
+            jinke saath tu bina filter ke
+            apna stupid version ban sake. 😂
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Aur haan,
+            bade hone ke chakkar mein
+            apni stupidity kam karne ki koshish mat karna...
+
+            warna main tujhe pehchanungi kaise? 😭😂
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Thank you for being one of those friends
+            jinke saath memories automatically ban jaati hain —
+
+            chahe woh achhi ho
+            ya embarrassing. 😂
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            So yeah...
+
+            Happy Birthday to my favourite stupid human. 🎂🫶🏻
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Khush reh,
+            mast reh,
+            enjoy kar,
+
+            aur please iss saal thoda sa sensible ban jana. or Padh lena insta kam chalana please!!!
+
+            <br>
+
+            <b>
+                Although...
+                mujhe pata hai ye hone wala nahi hai. 😭😂
+            </b>
+
+        </p>
+
+
+        <div class="signature">
+
+            — Unknown by choice. 😂🫶🏻
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="next"
+        onclick="nextPage('page4')"
+    >
+        One Last Thing... 👀
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================= FINAL PAGE ================= -->
+
+<section class="page" id="page4">
+
+<div class="content">
+
+    <div class="small">
+        Before you leave...
+    </div>
+
+
+    <div class="final">
+
+        May this year be
+
+        <br>
+
+        <span class="highlight">
+            really, really good
+        </span>
+
+        <br>
+
+        to you. 🫶🏻
+
+    </div>
+
+
+    <p class="subtitle">
+
+        Keep smiling,
+
+        keep annoying people,
+
+        keep being the same stupid Bharat. 😂
+
+        <br><br>
+
+        And most importantly...
+
+        <br>
+
+        <b>
+            Happy Birthday! 🎂✨
+        </b>
+
+    </p>
+
+
+    <div class="signature">
+
+        — Teri Vo best friend zjo tujhe kabhi nhi bhool sakti. 😂🫶🏻
+
+    </div>
+
+
+    <button
+        class="next"
+        onclick="celebrate()"
+    >
+        🎉 Celebrate!
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================= CELEBRATION POPUP ================= -->
+
+<div id="celebration">
+
+<div class="celebrate-box">
+
+    <div class="celebrate-title">
+
+        HAPPY<br>
+        BIRTHDAY! 🎂
+
+    </div>
+
+
+    <div class="celebrate-text">
+
+        Bharat, you actually made it to the end. I never thought you would.
+
+        <br>
+
+        Ab jaa aur birthday enjoy kar, Stupid! 🥳🫶🏻
+
+    </div>
+
+
+    <button onclick="closeCelebration()">
+        Okay okay 😭
+    </button>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* PAGE TRANSITIONS */
+
+let currentPage = "page1";
+
+function nextPage(id){
+
+    document
+        .getElementById(currentPage)
+        .classList.remove("active");
+
+    document
+        .getElementById(id)
+        .classList.add("active");
+
+    currentPage = id;
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+
+    /*
+       MUSIC START KARNE KI TRY
+
+       Browser autoplay block kare to
+       🎵 button se manually start ho jayega.
+    */
+
+    musicBtn.classList.add("show");
+
+    music.play()
+        .then(()=>{
+            musicBtn.classList.add("playing");
+        })
+        .catch(()=>{
+            musicBtn.classList.add("show");
+        });
+}
+
+
+/* MUSIC */
+
+const music =
+    document.getElementById("music");
+
+const musicBtn =
+    document.getElementById("musicBtn");
+
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play()
+            .then(()=>{
+                musicBtn.classList.add("playing");
+            })
+            .catch(()=>{});
+
+    }
+
+    else{
+
+        music.pause();
+
+        musicBtn.classList.remove("playing");
+
+    }
+}
+
+
+/* FLOATING HEARTS */
+
+function createHeart(){
+
+    const heart =
+        document.createElement("div");
+
+    heart.className = "heart";
+
+
+    const emojis = [
+        "♡",
+        "♥",
+        "💗",
+        "💖",
+        "✨"
+    ];
+
+
+    heart.textContent =
+        emojis[
+            Math.floor(
+                Math.random() * emojis.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+
+    heart.style.fontSize =
+        (14 + Math.random() * 18) + "px";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+
+setInterval(createHeart,700);
+
+
+/* BIRTHDAY CONFETTI */
+
+function celebrate(){
+
+    document
+        .getElementById("celebration")
+        .classList.add("show");
+
+
+    for(let i=0;i<180;i++){
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className =
+            "confetti";
+
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+
+        piece.style.setProperty(
+            "--drift",
+            (Math.random()*260 - 130) + "px"
+        );
+
+
+        piece.style.setProperty(
+            "--duration",
+            (2.2 + Math.random()*2.8) + "s"
+        );
+
+
+        piece.style.animationDelay =
+            (Math.random()*1.2) + "s";
+
+
+        const shapes = [
+            "🎉",
+            "🎊",
+            "✨",
+            "💗",
+            "💖",
+            "⭐",
+            "🥳",
+            "🎂"
+        ];
+
+
+        piece.textContent =
+            shapes[
+                Math.floor(
+                    Math.random() * shapes.length
+                )
+            ];
+
+
+        piece.style.fontSize =
+            (12 + Math.random()*18) + "px";
+
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(()=>{
+            piece.remove();
+        },5500);
+
+    }
+
+}
+
+
+/* CLOSE POPUP */
+
+function closeCelebration(){
+
+    document
+        .getElementById("celebration")
+        .classList.remove("show");
+
+}
+
+</script>
+
+</body>
+</html>
